@@ -11,27 +11,27 @@ This repository contains a robust Deep Learning pipeline designed to detect, seg
 
 ## 📸 Evaluation & Results
 
-The system generates an `annotated_evaluation.jpg` file to provide visual proof of the detection logic.
+The system generates a `required_Output_img.jpg` file to provide visual proof of the detection logic.
 
 ### **Detection Map**
-![Annotated Evaluation](/Assets/annotated_evaluation.jpg)
+![Annotated Evaluation](required_Output_img.jpg)
 
 * **Green Boxes:** Successfully detected standard slips.
-* **Yellow Boxes:** Slips identified and separated via the Recursive Sobel Splitting module.
+* **Cyan Boxes:** Slips identified and separated via the Recursive Sobel Splitting module.
 
 ## 🛠️ Installation & Usage
 
 
-2.  **Install Requirements**:
+1. **Install requirements**:
     ```bash
-    pip install -r requirements.txt
+    pip install opencv-python numpy notebook
     ```
 
-3.  **Run the Pipeline**:
-    Ensure your target image is named `input_image.jpeg` in the root directory, then run:
+2. **Run the notebook** from inside the `Quiz_02` folder:
     ```bash
-    python Deep_Learning_QUIZ_2.py
+    jupyter notebook Deep_Learning.ipynb
     ```
+    Run all cells in order. The first crops `input_image.jpeg`; the last splits the slips into `output_slips/`.
 
 ## 📝 Technical Implementation Details
 
